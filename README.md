@@ -11,12 +11,13 @@ A smart parking and campus navigation prototype for Sri Eshwar College of Engine
 
 ## Built with
 
-HTML, CSS, JavaScript 
+HTML, CSS and JavaScript 
 
 ## How to run
 
 Open `index.html` in a browser (internet required).
+steo by step guided user program.
 
-## curated by
+## Curated by
 
 Ponmathilakshmi V,Nitiksha S G,Priyadharshini R,Samreena U
