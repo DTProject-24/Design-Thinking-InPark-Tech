@@ -1,0 +1,50 @@
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F1F5F9;
+      color: #0F172A;
+    }
+    /* Custom subtle scrollbars for plot grid */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    /* Ticket perforated edge effect */
+    .ticket-divider {
+      position: relative;
+      border-top: 2px dashed #CBD5E1;
+    }
+    .ticket-divider::before,
+    .ticket-divider::after {
+      content: '';
+      position: absolute;
+      top: -11px;
+      width: 20px;
+      height: 20px;
+      background-color: #F1F5F9;
+      border-radius: 50%;
+    }
+    .ticket-divider::before {
+      left: -26px;
+      box-shadow: inset -2px 0 3px rgba(0,0,0,0.06);
+    }
+    .ticket-divider::after {
+      right: -26px;
+      box-shadow: inset 2px 0 3px rgba(0,0,0,0.06);
+    }
+    /* Animated dashed route line in SVG */
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -24;
+      }
+    }
+    .route-animated {
+      stroke-dasharray: 8 4;
+      animation: dashFlow 0.9s linear infinite;
+    }
