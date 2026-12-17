@@ -11,7 +11,7 @@ A smart parking and campus navigation prototype for Sri Eshwar College of Engine
 
 ## Built with
 
-HTML, CSS, JavaScript and Tailwind CSS
+HTML, CSS, JavaScript 
 
 ## How to run
 
