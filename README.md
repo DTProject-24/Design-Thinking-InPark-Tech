@@ -16,7 +16,7 @@ HTML, CSS and JavaScript
 ## How to run
 
 Open `index.html` in a browser (internet required).
-steo by step guided user program.
+Step by step guided user program.
 
 ## Curated by
 
