@@ -17,6 +17,6 @@ HTML, CSS, JavaScript
 
 Open `index.html` in a browser (internet required).
 
-## Author
+## curated by
 
 Ponmathilakshmi V,Nitiksha S G,Priyadharshini R,Samreena U
